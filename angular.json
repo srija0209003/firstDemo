@@ -45,6 +45,7 @@
               "outputHashing": "all"
             },
             "development": {
+              
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
@@ -59,7 +60,8 @@
               "buildTarget": "firstDemo:build:production"
             },
             "development": {
-              "buildTarget": "firstDemo:build:development"
+              "buildTarget": "firstDemo:build:development",
+              "hmr":false
             }
           },
           "defaultConfiguration": "development"
